@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PokeMMO Field Guide</title>
+  <meta name="description" content="Unofficial PokeMMO guide: starting tips, Pokédex with catch spots, items, money, EV and XP training.">
+  <meta name="theme-color" content="#14161c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#start" class="brand" aria-label="Home">
+      <img src="icons/icon.svg" alt="" width="28" height="28">
+      <span>Field Guide <small>for PokeMMO</small></span>
+    </a>
+    <label class="global-search">
+      <span class="sr">Search Pokémon</span>
+      <input id="globalSearch" type="search" placeholder="Search Pokémon…" autocomplete="off">
+    </label>
+  </header>
+
+  <nav class="nav" aria-label="Sections">
+    <a href="#start" data-tab="start"><span class="ico">⚑</span><span>Start</span></a>
+    <a href="#dex" data-tab="dex"><span class="ico">◉</span><span>Pokédex</span></a>
+    <a href="#story" data-tab="story"><span class="ico">☰</span><span>Story</span></a>
+    <a href="#maps" data-tab="maps"><span class="ico">⌖</span><span>Maps</span></a>
+    <a href="#berries" data-tab="berries"><span class="ico">✿</span><span>Berries</span></a>
+    <a href="#breeding" data-tab="breeding"><span class="ico">♥</span><span>Breeding</span></a>
+    <a href="#bp" data-tab="bp"><span class="ico">◈</span><span>BP</span></a>
+    <a href="#items" data-tab="items"><span class="ico">◆</span><span>Items</span></a>
+    <a href="#money" data-tab="money"><span class="ico">$</span><span>Money</span></a>
+    <a href="#ev" data-tab="ev"><span class="ico">▲</span><span>EVs</span></a>
+    <a href="#xp" data-tab="xp"><span class="ico">★</span><span>XP</span></a>
+    <a href="#about" data-tab="about" class="nav-about"><span class="ico">i</span><span>About</span></a>
+  </nav>
+
+  <main id="view" tabindex="-1"></main>
+
+  <script src="data/guide.js"></script>
+  <script src="data/pokedex.js"></script>
+  <script src="data/story.js"></script>
+  <script src="data/maps.js"></script>
+  <script src="data/berries.js"></script>
+  <script src="data/breeding.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
