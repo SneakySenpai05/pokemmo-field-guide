@@ -2,6 +2,20 @@
 
 An unofficial guide app for PokeMMO that runs on phone and PC. It never touches the game: no memory reading, no file changes.
 
+**Live:** https://sneakysenpai05.github.io/pokemmo-field-guide/
+
+To install it, open that link and choose "Add to Home screen" (Android Chrome / iPhone Safari) or use the install icon in the
+address bar (Chrome / Edge on PC). Once installed, it works offline.
+
+## Updating the live site
+Commit and push to `main`; GitHub Pages rebuilds within a minute or two. If you change any file, bump `VERSION` in `sw.js` so
+installed copies fetch the new files.
+```powershell
+git add -A
+git commit -m "Describe the change"
+git push
+```
+
 ## Sections
 - **Start**: which region to start in, starter picks, region rules, utility Pokémon, first steps, common mistakes
 - **Pokédex**: all 649 Pokémon with stats, EV yield, abilities, type matchups, evolutions, catch spots per region, a caught checklist,
